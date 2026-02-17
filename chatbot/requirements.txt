@@ -1,0 +1,6 @@
+fastapi[standarad]
+uvicorn
+pandas
+requests
+google-generativeai
+openai

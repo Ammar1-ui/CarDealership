@@ -1,0 +1,6 @@
+__pycache__/
+.env
+myvenv/
+cars.db
+dealership_inventory.db
+temp_feed.txt
